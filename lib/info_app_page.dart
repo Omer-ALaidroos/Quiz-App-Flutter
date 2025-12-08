@@ -7,15 +7,24 @@ class InfoAppPage extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('حول التطبيق'),
-        backgroundColor: Colors.deepPurpleAccent,
+        iconTheme:const IconThemeData(
+          color: Colors.white,
+        ),
+        title: const Text(
+          'حول التطبيق',
+          style: TextStyle(
+            color: Colors.white,
+            fontSize: 24,
+            fontWeight: FontWeight.bold,),
+          ),
+        backgroundColor:const Color.fromARGB(255, 2, 53, 99),
       ),
       body: Container(
         decoration: const BoxDecoration(
           gradient: LinearGradient(
             colors: [
-              Colors.deepPurpleAccent,
-              Colors.purpleAccent,
+             Color.fromARGB(255, 2, 53, 99),
+              Color.fromARGB(255, 8, 109, 194),
             ],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,

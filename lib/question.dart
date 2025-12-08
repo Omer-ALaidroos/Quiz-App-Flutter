@@ -32,8 +32,8 @@ class _QuestionState extends State<Question> {
         decoration: const BoxDecoration(
           gradient: LinearGradient(
             colors: [
-              Colors.deepPurpleAccent,
-              Colors.purpleAccent,
+              Color.fromARGB(255, 2, 53, 99),
+              Color.fromARGB(255, 8, 109, 194),
             ],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
@@ -56,7 +56,7 @@ class _QuestionState extends State<Question> {
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 30),
-              // [ [1, 2, 3], 4 ] => [ 1, 2, 3, 4 ]
+             
               ...currenQuestion.shuffledAnswers.map((e) {
                 return Container(
                   margin: const EdgeInsets.all(5),

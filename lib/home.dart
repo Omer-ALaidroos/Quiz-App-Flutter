@@ -16,16 +16,28 @@ class Home extends StatelessWidget {
   Widget build(BuildContext context) {
     return Scaffold(
       appBar: AppBar(
-        title: const Text('Quiz App'),
-        backgroundColor: Colors.deepPurpleAccent,
+        iconTheme:const IconThemeData(
+          color: Colors.white,
+        ),
+        title: const Text(
+          'Quiz App',
+        style: TextStyle(
+          color: Colors.white,
+          fontSize: 24,
+          fontWeight: FontWeight.bold,
+        
+        ),
+        ),
+        backgroundColor: const Color.fromARGB(255, 2, 53, 99),
       ),
       drawer: Drawer(
+        
         child: ListView(
           padding: EdgeInsets.zero,
           children: [
             const DrawerHeader(
               decoration: BoxDecoration(
-                color: Colors.deepPurpleAccent,
+                color: Color.fromARGB(255, 2, 53, 99),
               ),
               child: Text(
                 'القائمة',
@@ -34,7 +46,7 @@ class Home extends StatelessWidget {
             ),
             ListTile(
               leading: const Icon(Icons.add),
-              title: const Text('إضافة سؤال'),
+              title: const Text("الأسئلة"),
               onTap: () {
                 Navigator.of(context).push(MaterialPageRoute(
                   builder: (context) => const AddQuestionPage(),
@@ -57,8 +69,8 @@ class Home extends StatelessWidget {
         decoration: const BoxDecoration(
           gradient: LinearGradient(
             colors: [
-              Colors.deepPurpleAccent,
-              Colors.purpleAccent,
+              Color.fromARGB(255, 2, 53, 99),
+              Color.fromARGB(255, 8, 109, 194),
             ],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
@@ -68,23 +80,25 @@ class Home extends StatelessWidget {
           child: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
-              Image.asset(
+             Image.asset( 
                 'assets/images/quiz-logo.png',
-                width: 300,
-                color: Colors.white.withOpacity(0.65),
-              ),
+                width: 200,
+                height: 200,
+             ),
               const SizedBox(height: 80),
               Text(
-                'Learn Flutter!',
+                'Learn Geographically',
                 style: GoogleFonts.lato(
                   fontSize: 24,
-                  color: Colors.white.withOpacity(0.65),
+                  color: Colors.white,
+                  fontWeight: FontWeight.bold,
                 ),
               ),
               const SizedBox(height: 40),
               OutlinedButton.icon(
                 style: OutlinedButton.styleFrom(
-                  foregroundColor: Colors.white.withOpacity(0.65),
+                  side: const BorderSide(color: Colors.white),
+                  foregroundColor: Colors.white,
                 ),
                 onPressed: () {
                   if (questions.isEmpty) {

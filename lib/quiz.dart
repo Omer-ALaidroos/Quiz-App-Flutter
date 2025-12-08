@@ -52,7 +52,7 @@ class _QuizState extends State<Quiz> {
 
   void switchScreen() {
     setState(() {
-      // إعادة تعيين الإجابات المختارة عند بدء اختبار جديد
+     
       selectedAnswers = [];
       if (questions.isNotEmpty) {
         activeScreen = Question(chooseAnswer);

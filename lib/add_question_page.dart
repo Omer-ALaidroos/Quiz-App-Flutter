@@ -10,7 +10,7 @@ class AddQuestionPage extends StatefulWidget {
 }
 
 class _AddQuestionPageState extends State<AddQuestionPage> {
-  // وحدات تحكم للوصول إلى النصوص داخل حقول الإدخال
+ 
   final _questionController = TextEditingController();
   final _correctAnswerController = TextEditingController();
   final _wrongAnswer1Controller = TextEditingController();
@@ -19,7 +19,7 @@ class _AddQuestionPageState extends State<AddQuestionPage> {
 
   @override
   void dispose() {
-    // التخلص من وحدات التحكم عند إغلاق الصفحة لتجنب تسرب الذاكرة
+   
     _questionController.dispose();
     _correctAnswerController.dispose();
     _wrongAnswer1Controller.dispose();
@@ -58,7 +58,7 @@ void _addQuestion() {
       const SnackBar(content: Text('تمت إضافة السؤال بنجاح!')),
     );
 
-    // العودة إلى الصفحة الرئيسية بعد الإضافة
+   
     Navigator.of(context).pop();
   }
 
@@ -98,7 +98,7 @@ void _addQuestion() {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               const SizedBox(height: 20),
-              // حقل إدخال السؤال
+             
               TextField(
                 controller: _questionController,
                 decoration: const InputDecoration(
@@ -107,7 +107,7 @@ void _addQuestion() {
                 ),
               ),
               const SizedBox(height: 30),
-              // حقل إدخال الإجابة الصحيحة
+             
               TextField(
                 controller: _correctAnswerController,
                 decoration: const InputDecoration(
@@ -117,7 +117,7 @@ void _addQuestion() {
                 ),
               ),
               const SizedBox(height: 20),
-              // حقل إدخال إجابة خاطئة 1
+             
               TextField(
                 controller: _wrongAnswer1Controller,
                 decoration: const InputDecoration(
@@ -127,7 +127,7 @@ void _addQuestion() {
                 ),
               ),
               const SizedBox(height: 20),
-              // حقل إدخال إجابة خاطئة 2
+             
               TextField(
                 controller: _wrongAnswer2Controller,
                 decoration: const InputDecoration(
@@ -137,7 +137,7 @@ void _addQuestion() {
                 ),
               ),
               const SizedBox(height: 20),
-              // حقل إدخال إجابة خاطئة 3
+             
               TextField(
                 controller: _wrongAnswer3Controller,
                 decoration: const InputDecoration(
@@ -147,7 +147,7 @@ void _addQuestion() {
                 ),
               ),
 
-              const SizedBox(height: 40),
+              const SizedBox(height: 20),
               ElevatedButton(
                 onPressed: _addQuestion,
                 style: ElevatedButton.styleFrom(

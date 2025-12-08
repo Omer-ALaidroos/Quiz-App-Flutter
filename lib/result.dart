@@ -8,8 +8,10 @@ class Result extends StatelessWidget {
   const Result(
     this.selectedAnswers,
     this.restart,
-    this.goToHome, {
-    super.key}
+    this.goToHome, 
+    {
+       super.key
+    }
   );
 
   final List<String> selectedAnswers;
@@ -29,6 +31,7 @@ class Result extends StatelessWidget {
     }
     return summary;
   }
+  
 
   @override
   Widget build(BuildContext context) {
@@ -41,8 +44,8 @@ class Result extends StatelessWidget {
         decoration: const BoxDecoration(
           gradient: LinearGradient(
             colors: [
-              Colors.deepPurpleAccent,
-              Colors.purpleAccent,
+              Color.fromARGB(255, 2, 53, 99),
+              Color.fromARGB(255, 8, 109, 194),
             ],
             begin: Alignment.topLeft,
             end: Alignment.bottomRight,
